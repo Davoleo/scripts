@@ -11,7 +11,7 @@
 // @grant GM_setClipboard
 // @grant GM_notification
 // @run-at document-idle
-// @version 1.0.1
+// @version 1.1.0
 // @downloadURL https://github.com/Davoleo/scripts/raw/master/anisekaidumper/anisekaidumper.user.js
 // @updateURL https://github.com/Davoleo/scripts/raw/master/anisekaidumper/anisekaidumper.user.js
 // @license MIT
